@@ -1,10 +1,9 @@
 from pathlib import Path
 
 ENTRY = (
-    "Add a Next Badge progress bar to every profile that advances with each "
-    "daily check-in and reveals a one-click mint button when full, turning "
-    "every check-in into visible progress and each completed bar into an "
-    "immediate badge mint."
+    "Add a Next Badge progress bar to every profile that fills with each "
+    "daily check-in and reveals a one-click mint button when full, giving "
+    "users a visible reason to check in and mint right away."
 )
 
 
